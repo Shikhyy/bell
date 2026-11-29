@@ -276,6 +276,8 @@ Secrets stay out of git: `research/.env` and every `*.env` are ignored. Never co
 
 <br>
 
+**Addresses checked against Base.** `pnpm --dir terminal verify:addresses` compares every token and Chainlink feed address bell uses with Base's official [Tokenized Stocks API](https://docs.base.org/sdks/tokenized-stocks/overview) (read-only, no key) and prints each token's current multiplier. All 10 match.
+
 ## Honest limits
 
 - Feeds update on a 0.5% move or a 24 h heartbeat, so the first print after a bell can trail the true open.
