@@ -1,4 +1,5 @@
 name: forward-test
+# Runs on a schedule and can be started by hand from the Actions tab.
 
 # The weekly reopen is Sunday 20:00 ET = Monday 01:00 UTC while the US is on standard time
 # (until 8 Mar 2027). The backtest forecasts from the pool price 30 s before the bell, so predict as late as
