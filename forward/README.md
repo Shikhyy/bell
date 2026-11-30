@@ -9,3 +9,10 @@ Backtests can be tuned after the fact. This folder holds forecasts made **before
 The predictor refuses to run once any feed has printed after the bell, or when the bell is more than 4 hours away.
 
 Scheduled runs: `.github/workflows/forward.yml` predicts before each Sunday reopen and scores after it, committing as a bot so the timestamps are GitHub's, not mine.
+
+## Local fallback
+
+GitHub Actions did not register the workflows on this repository (the Actions page shows "No workflows found"), so the 29 Nov
+bell was not forecast. The record has one rehearsal and no real weekly reopen yet. `run-local.sh` repeats the workflow from a laptop:
+it writes the forecast, anchors its hash on Base Sepolia (`anchors.md`), commits and pushes. The anchor transaction is the
+independent timestamp when the commit is not made by the Actions bot. `launchd/` holds one-off jobs for the 6 Dec reopen (IST local time).
