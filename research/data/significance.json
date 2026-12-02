@@ -1,0 +1,134 @@
+{
+  "overall": {
+    "events": 629,
+    "days": 79,
+    "skill": 0.742,
+    "skill_ci95": [
+      0.5742,
+      0.8292
+    ],
+    "mean_crps_gain_bp": 42.83,
+    "t_stat": 7.72,
+    "p_two_sided": 1.1690016121228838e-14,
+    "pit_deciles": [
+      0.0509,
+      0.1017,
+      0.1526,
+      0.1304,
+      0.0938,
+      0.1049,
+      0.1479,
+      0.1033,
+      0.07,
+      0.0445
+    ],
+    "pit_n": 629,
+    "method": "cluster bootstrap by calendar day (4000 resamples, seed 7); paired t over days; PIT of the DEX Laplace forecast"
+  },
+  "by_kind": {
+    "open_0930": {
+      "events": 94,
+      "days": 52,
+      "skill": 0.7882,
+      "skill_ci95": [
+        0.7221,
+        0.8397
+      ],
+      "mean_crps_gain_bp": 65.94,
+      "t_stat": 4.14,
+      "p_two_sided": 3.469218243366719e-05,
+      "pit_deciles": [
+        0.0319,
+        0.1383,
+        0.1489,
+        0.0851,
+        0.0745,
+        0.0957,
+        0.1383,
+        0.1596,
+        0.0638,
+        0.0638
+      ],
+      "pit_n": 94,
+      "method": "cluster bootstrap by calendar day (4000 resamples, seed 7); paired t over days; PIT of the DEX Laplace forecast"
+    },
+    "other": {
+      "events": 392,
+      "days": 70,
+      "skill": 0.7922,
+      "skill_ci95": [
+        0.6498,
+        0.8644
+      ],
+      "mean_crps_gain_bp": 44.52,
+      "t_stat": 9.42,
+      "p_two_sided": 4.5468205408958125e-21,
+      "pit_deciles": [
+        0.0434,
+        0.0969,
+        0.1556,
+        0.1505,
+        0.0842,
+        0.1097,
+        0.1607,
+        0.0918,
+        0.0689,
+        0.0383
+      ],
+      "pit_n": 392,
+      "method": "cluster bootstrap by calendar day (4000 resamples, seed 7); paired t over days; PIT of the DEX Laplace forecast"
+    },
+    "pre_0400": {
+      "events": 50,
+      "days": 35,
+      "skill": 0.338,
+      "skill_ci95": [
+        -0.8864,
+        0.8604
+      ],
+      "mean_crps_gain_bp": 5.31,
+      "t_stat": 0.15,
+      "p_two_sided": 0.8809760323649041,
+      "pit_deciles": [
+        0.06,
+        0.16,
+        0.18,
+        0.06,
+        0.06,
+        0.12,
+        0.22,
+        0.14,
+        0.0,
+        0.0
+      ],
+      "pit_n": 50,
+      "method": "cluster bootstrap by calendar day (4000 resamples, seed 7); paired t over days; PIT of the DEX Laplace forecast"
+    },
+    "sun_reopen": {
+      "events": 81,
+      "days": 12,
+      "skill": 0.7735,
+      "skill_ci95": [
+        0.7132,
+        0.8313
+      ],
+      "mean_crps_gain_bp": 46.54,
+      "t_stat": 5.83,
+      "p_two_sided": 5.555615595531706e-09,
+      "pit_deciles": [
+        0.0617,
+        0.0617,
+        0.1481,
+        0.1235,
+        0.1728,
+        0.0617,
+        0.0741,
+        0.0864,
+        0.1358,
+        0.0741
+      ],
+      "pit_n": 81,
+      "method": "cluster bootstrap by calendar day (4000 resamples, seed 7); paired t over days; PIT of the DEX Laplace forecast"
+    }
+  }
+}

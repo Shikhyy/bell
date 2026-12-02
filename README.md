@@ -80,6 +80,10 @@ Context: LPs in Aero Slipstream stock pools on Base lost **169% a year before AE
 - **[Gap-risk calculator](https://bell.embarko.app/terminal/calculator):** enter what you hold in tokenized stocks and see the typical swing and the bad case at the next oracle update. Inputs stay in your browser.
 - **Bell calendar:** subscribe to [`/bells.ics`](https://bell.embarko.app/bells.ics) in any calendar app to get an alert 10 minutes before each oracle bell.
 
+## How sure are we?
+
+`uv run python -m bell_research.significance` (in `research/`) resamples the 629 scored boundaries by calendar day, because the ten stocks wake together and are not independent. The 74.2% skill has a **95% interval of +57% to +83%** over 79 days (paired test p ≈ 1e-14). By kind: weekly reopen +77% (+71% to +83%), 09:30 open +79% (+72% to +84%); the 04:00 pre-market has no reliable skill (interval −89% to +86%). The PIT histogram is a little thin in both tails (5% and 4% in the outer deciles instead of 10%), so the bands are slightly too wide, which matches the 90% coverage of the nominal 80% band. Results are in `research/data/significance.json`.
+
 ## Forward test
 
 A backtest can be tuned after the fact, so the repo also records forecasts **before** each bell and scores them afterwards.
